@@ -1,5 +1,28 @@
 # Changelog
 
+## [v0.5.3](https://github.com/sebastiangaiser/ca-controller-for-strimzi/releases/tag/v0.5.3)
+
+[Compare to previous version](https://github.com/sebastiangaiser/ca-controller-for-strimzi/compare/v0.5.2...v0.5.3)
+
+### Bug Fixes
+
+- **deps**: update kubernetes monorepo to v0.37.2 (#245) ([09a8713](https://github.com/sebastiangaiser/ca-controller-for-strimzi/commit/09a8713dfecbd79ef5196594ba4874293035212c))
+- **deps**: update module github.com/onsi/ginkgo/v2 to v2.34.0 (#247) ([7e04a5d](https://github.com/sebastiangaiser/ca-controller-for-strimzi/commit/7e04a5d1ece8b8ed87a4ced16d95e45b98982125))
+- **deps**: update module sigs.k8s.io/controller-runtime to v0.25.3 (#253) ([f5c72dc](https://github.com/sebastiangaiser/ca-controller-for-strimzi/commit/f5c72dc7a72713a7e8de5908a975d425265e82d8))
+- **deps**: update kubernetes monorepo to v0.37.3 (#255) ([1a2ba86](https://github.com/sebastiangaiser/ca-controller-for-strimzi/commit/1a2ba86d938817fd1784be8b7f5c2d06f143e7e2))
+- **deps**: update module github.com/onsi/ginkgo/v2 to v2.35.0 (#256) ([20aba21](https://github.com/sebastiangaiser/ca-controller-for-strimzi/commit/20aba215ad2d55b2f9f4341957d05f1a1ec12bc8))
+- **deps**: update module github.com/onsi/ginkgo/v2 to v2.36.0 (#258) ([432f86e](https://github.com/sebastiangaiser/ca-controller-for-strimzi/commit/432f86eb11f7023cffb19599ca631be7b784e340))
+- **deps**: update kubernetes monorepo to v0.37.4 (#259) ([1f58835](https://github.com/sebastiangaiser/ca-controller-for-strimzi/commit/1f58835ad80443b21c14a7743e857c4828f58fec))
+- **deps**: update module github.com/onsi/ginkgo/v2 to v2.37.0 (#261) ([079c512](https://github.com/sebastiangaiser/ca-controller-for-strimzi/commit/079c512b83666ec1c0721c00ed7c1aa07e9623e3))
+- **deps**: update module github.com/onsi/ginkgo/v2 to v2.38.0 (#264) ([dc44f28](https://github.com/sebastiangaiser/ca-controller-for-strimzi/commit/dc44f2837916abc4239f761e5edda7ee29cfb163))
+- **deps**: update kubernetes monorepo to v0.38.0 (#266) ([f995179](https://github.com/sebastiangaiser/ca-controller-for-strimzi/commit/f995179c055b7b234ef75755c8cf0c2f54b6d2ac))
+- **deps**: update module github.com/onsi/ginkgo/v2 to v2.39.0 (#268) ([c4a5544](https://github.com/sebastiangaiser/ca-controller-for-strimzi/commit/c4a55448b6312b8882821e3666059a8e24b133b5))
+- **deps**: update module github.com/onsi/ginkgo/v2 to v2.39.1 (#269) ([f3b9b30](https://github.com/sebastiangaiser/ca-controller-for-strimzi/commit/f3b9b30869e66e500634df21afbc8edf8c573749))
+- **deps**: update module github.com/onsi/ginkgo/v2 to v2.40.0 (#270) ([d14c76a](https://github.com/sebastiangaiser/ca-controller-for-strimzi/commit/d14c76a340f545f9553c0a2f1631f2213733c5d4))
+- **deps**: update module github.com/onsi/ginkgo/v2 to v2.40.1 (#271) ([1a2df9b](https://github.com/sebastiangaiser/ca-controller-for-strimzi/commit/1a2df9b0c79d25b3b0a31d5e5336887d39256d1f))
+- **deps**: update module github.com/onsi/ginkgo/v2 to v2.40.2 (#272) ([7211b21](https://github.com/sebastiangaiser/ca-controller-for-strimzi/commit/7211b21db9eadf53a1e3fe578c5173cf58613e17))
+- **deps**: update module github.com/onsi/ginkgo/v2 to v2.40.3 (#273) ([11c465a](https://github.com/sebastiangaiser/ca-controller-for-strimzi/commit/11c465a983b0de5a9b1ba780725076370b2b1397))
+
 ## [v0.5.2](https://github.com/sebastiangaiser/ca-controller-for-strimzi/releases/tag/v0.5.2)
 
 [Compare to previous version](https://github.com/sebastiangaiser/ca-controller-for-strimzi/compare/v0.5.1...v0.5.2)
